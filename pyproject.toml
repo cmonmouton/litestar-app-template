@@ -1,0 +1,12 @@
+[project]
+name = "litestarexemple"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "litestar[opentelemetry,standard]>=2.18.0",
+    "opentelemetry-exporter-otlp>=1.38.0",
+    "opentelemetry-instrumentation-httpx>=0.59b0",
+    "opentelemetry-sdk>=1.38.0",
+]
